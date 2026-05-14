@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Inicio - Vanidad Terciopelo</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="logo.svg">
+</head>
+
+<body>
+    
+
+    <!-- MENU -->
+    <nav class="menu">
+        <h2 class="logo">
+            <img src="logo.svg" alt="Logo Vanidad Terciopelo" class="logo-img">
+            Vanidad Terciopelo
+        </h2>
+        <div class="links">
+            <a href="index.html">Inicio</a>
+            <a href="productos.html">Productos</a>
+            <a href="contactos.html">Contacto</a>
+            <a href="acerca de.html">Acerca de</a>
+            <a href="ubicacion.html">Ubicación</a>
+        </div>
+        <div class="carrito-icono" onclick="toggleCarrito()">
+            🛒 <span id="contador">0</span>
+        </div>
+    </nav>
+
+    <!-- PANEL DEL CARRITO -->
+    <div id="panel-carrito" class="panel-carrito">
+        <h3>Carrito</h3>
+        <ul id="lista-carrito"></ul>
+        <div class="total-line">
+            <span>Total</span>
+            <span>$<span id="total">0</span></span>
+        </div>
+        <button onclick="vaciarCarrito()">Vaciar Carrito</button>
+        <button onclick="toggleCarrito()" class="btn-cerrar">Cerrar</button>
+    </div>
+
+    <hr>
+
+    <!-- SECCIÓN HERO -->
+    <section class="hero">
+        <h1>Bienvenido a Vanidad Terciopelo</h1>
+        <p>Descubre productos capilares de alta calidad para el cuidado de tu cabello. Tratamientos, mascarillas y más para lucir un cabello saludable y hermoso.</p>
+        <a href="productos.html" class="btn-comprar">Ver Productos</a>
+    </section>
+
+    <!-- SECCIÓN DE CARRUSEL DE IMÁGENES -->
+    <section class="productos-destacados">
+        <h2>Galería de Productos</h2>
+        <div class="carrusel-container">
+            <img src="image copy/descargar (5).jpg" alt="Tratamiento Capilar">
+            <img src="image copy/Custom Lotion Bottle Packaging _ One-Stop Skincare Manufacturer.jpg">
+            <img src="image copy/41047c00d39187ce355e2572e6c819e7.jpg" alt="Shampoo hidratante">
+            <img src="image copy/8641f9dcf8cf1489312c3d145ffbb3d3.jpg" alt="Mascarilla nutritiva">
+            <img src="image copy/Faces Beauty✨ - Yourartsyhub Photography.jpg" alt="Kit reparación">
+            <img src="image copy/descargar (8).jpg" alt="Tratamiento anti frizz">
+            <img src="image copy/AMPOLLA LACTOPLEX PARA CABELLO LISO ICY HAIR LOVE.jpg" alt="Ampolla Lactoplex">
+            <img src="image copy/Cherry Blossom.jpg" alt="Cherry Blossom">
+            <img src="image copy/descargar (12).jpg" alt="Tratamiento Capilar">
+            <img src="image copy/descargar (4).jpg" alt="Crema para rizos">
+            <img src="image copy/41047c00d39187ce355e2572e6c819e7.jpg" alt="Shampoo hidratante">
+            <img src="image copy/8641f9dcf8cf1489312c3d145ffbb3d3.jpg" alt="Mascarilla nutritiva">
+        </div>
+    </section>
+
+    <hr>
+
+    <!-- FOOTER -->
+    <footer>
+        <div class="footer-content">
+            <p>© 2026 Vanidad Terciopelo. Productos profesionales para el cuidado de tu cabello.</p>
+            <div class="social-buttons">
+                <button type="button" onclick="openSocial('facebook')">Facebook</button>
+                <button type="button" onclick="openSocial('instagram')">Instagram</button>
+                <button type="button" onclick="openSocial('whatsapp')">WhatsApp</button>
+                <button type="button" onclick="openSocial('tiktok')">TikTok</button>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    
+</body>
+
+</html>

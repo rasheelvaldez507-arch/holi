@@ -1,0 +1,293 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Productos - Vanidad Terciopelo</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="icon" href="logo.svg">
+
+</head>
+
+<body>
+
+<!-- MENU -->
+<nav class="menu">
+
+<h2 class="logo">
+  <img src="logo.svg" alt="Logo Vanidad Terciopelo" class="logo-img">
+  Vanidad Terciopelo
+</h2>
+
+<div class="links">
+<a href="index.html">Inicio</a>
+<a href="productos.html">Productos</a>
+<a href="contactos.html">Contacto</a>
+<a href="acerca de.html">Acerca de</a>
+<a href="ubicacion.html">Ubicación</a>
+</div>
+
+<div class="carrito-icono" onclick="toggleCarrito()">
+  🛒 <span id="contador">0</span>
+</div>
+</nav>
+
+<!-- PANEL DEL CARRITO -->
+<div id="panel-carrito" class="panel-carrito">
+  <h3>Carrito</h3>
+  <ul id="lista-carrito"></ul>
+  <p>Total: $<span id="total">0</span></p>
+  <button onclick="vaciarCarrito()">Vaciar Carrito</button>
+  <button onclick="toggleCarrito()" class="btn-cerrar">Cerrar</button>
+</div>
+
+<hr>
+
+<section class="productos">
+
+<h1>Nuestros Productos</h1>
+<div class="buscador">
+  <input id="buscador" type="search" placeholder="Buscar producto..." aria-label="Buscar producto">
+</div>
+<p id="sin-resultados" class="sin-resultados">No se encontraron productos.</p>
+<div class="galeria">
+
+<div class="producto">
+<img src="image copy/descargar (5).jpg" alt="Tratamiento Capilar">
+
+<p>Tratamiento Capilar</p>
+<p class="precio">$1800</p>
+<button onclick="agregarCarrito('Tratamiento Capilar', 1800)" class="btn-comprar">Agregar al Carrito</button>
+</div>
+
+<div class="producto">
+<img src="image copy/descargar (4).jpg" alt="Crema para rizos">
+<p>Crema para rizos</p>
+<p class="precio">$1650</p>
+<button onclick="agregarCarrito('Crema para rizos', 1650)" class="btn-comprar">Agregar al Carrito</button>
+</div>
+
+<div class="producto">
+<img src="image copy/41047c00d39187ce355e2572e6c819e7.jpg" alt="Shampoo hidratante">
+<p>Shampoo hidratante</p>
+<p class="precio">$1750</p>
+<button onclick="agregarCarrito('Shampoo hidratante', 1750)" class="btn-comprar">Agregar al Carrito</button>
+</div>
+
+<div class="producto">
+<img src="image copy/8641f9dcf8cf1489312c3d145ffbb3d3.jpg" alt="Mascarilla nutritiva">
+<p>Mascarilla nutritiva</p>
+<p class="precio">$1590</p>
+<button onclick="agregarCarrito('Mascarilla nutritiva', 1590)" class="btn-comprar">Agregar al Carrito</button>
+</div>
+
+<div class="producto">
+<img src="image copy/Faces Beauty✨ - Yourartsyhub Photography.jpg" alt="Kit reparación">
+<p>Kit reparación</p>
+<p class="precio">$2450</p>
+<button onclick="agregarCarrito('Kit reparación', 2450)" class="btn-comprar">Agregar al Carrito</button>
+</div>
+
+<div class="producto">
+<img src="image copy/descargar (8).jpg" alt="Tratamiento anti frizz">
+<p>Tratamiento anti frizz</p>
+<p class="precio">$2200</p>
+<button onclick="agregarCarrito('Tratamiento anti frizz', 2200)" class="btn-comprar">Agregar al Carrito</button>
+</div>
+
+<div class="producto">
+<img src="image copy/AMPOLLA LACTOPLEX PARA CABELLO LISO ICY HAIR LOVE.jpg" alt="Ampolla Lactoplex">
+<p>Ampolla Lactoplex</p>
+<p class="precio">$2100</p>
+<button onclick="agregarCarrito('Ampolla Lactoplex', 2100)" class="btn-comprar">Agregar al Carrito</button>
+</div>
+
+<div class="producto">
+<img src="image copy/Cherry Blossom.jpg" alt="Cherry Blossom">
+<p>Cherry Blossom</p>
+<p class="precio">$1450</p>
+<button onclick="agregarCarrito('Cherry Blossom', 1450)" class="btn-comprar">Agregar al Carrito</button>
+</div>
+
+<div class="producto">
+<img src="image copy/Keratin.jpg" alt="Tratamiento Keratina">
+<p>Tratamiento Keratina</p>
+<p class="precio">$2300</p>
+<button onclick="agregarCarrito('Tratamiento Keratina', 2300)" class="btn-comprar">Agregar al Carrito</button>
+</div>
+
+<div class="producto">
+<img src="image copy/KIT KARSEELL.jpg" alt="Kit Karseell">
+<p>Kit Karseell</p>
+<p class="precio">$2400</p>
+<button onclick="agregarCarrito('Kit Karseell', 2400)" class="btn-comprar">Agregar al Carrito</button>
+</div>
+<div class="producto">
+<img src="image copy/pocion-capilar-kit-pocion (1).webp" alt="Poción Capilar">
+<p>Poción Capilar</p>
+<p class="precio">$1900</p>
+<button onclick="agregarCarrito('Poción Capilar', 1900)" class="btn-comprar">Agregar al Carrito</button>
+</div>
+<div class="producto">
+<img src="image copy/Scalp Flake-Relief Line.jpg" alt="Línea Anti Caspa">
+<p>Línea Anti Caspa</p>
+<p class="precio">$2050</p>
+<button onclick="agregarCarrito('Línea Anti Caspa', 2050)" class="btn-comprar">Agregar al Carrito</button>
+</div>
+<div class="producto">
+<img src="image copy/descargar (15).jpg" alt="Tratamiento Anti Frizz Premium">
+<p>Tratamiento Anti Frizz Premium</p>
+<p class="precio">$2650</p>
+<button onclick="agregarCarrito('Tratamiento Anti Frizz Premium', 2650)" class="btn-comprar">Agregar al Carrito</button>
+</div>
+<div class="producto">
+<img src="image copy/essential Braé.jpg" alt="linea del pelo">
+<p>Linea del pelo</p>
+<p class="precio">$1850</p>
+<button onclick="agregarCarrito('Linea del pelo', 1850)" class="btn-comprar">Agregar al Carrito</button>
+</div>
+<div class="producto">
+<img src="image copy/Best 셀메이징 저분자 콜라겐 모공 탄력앰플 30ml🤩.jpg" alt="Gotero">
+<p>Gotero</p>
+<p class="precio">$1500</p>
+<button onclick="agregarCarrito('Gotero', 1500)" class="btn-comprar">Agregar al Carrito</button>
+</div>
+<div class="producto">
+<img src="image copy/Sérum Thermal HyaloLift.jpg" alt="Gotero">
+<p>Crema laciadora</p>
+<p class="precio">$1950</p>
+<button onclick="agregarCarrito('Crema laciadora', 1950)" class="btn-comprar">Agregar al Carrito</button>
+</div>
+<div class="producto">
+<img src="image copy/Custom Lotion Bottle Packaging _ One-Stop Skincare Manufacturer.jpg" alt="Gotero">
+<p>Crema lacidora</p>
+<p class="precio">$1950</p>
+<button onclick="agregarCarrito('Crema lacidora', 1950)" class="btn-comprar">Agregar al Carrito</button>
+</div>
+<div class="producto">
+<img src="image copy/descargar (22).jpg" alt="Gotero">
+<p>Producto anti caspa</p>
+<p class="precio">$1750</p>
+<button onclick="agregarCarrito('Producto anti caspa', 1750)" class="btn-comprar">Agregar al Carrito</button>
+</div>
+<div class="producto">
+<img src="image copy/descargar (23).jpg" alt="Gotero">
+<p>Acerte capilar</p>
+<p class="precio">$1550</p>
+<button onclick="agregarCarrito('Acerte capilar', 1550)" class="btn-comprar">Agregar al Carrito</button>
+</div>
+<div class="producto">
+<img src="image copy/descargar (21).jpg" alt="Gotero">
+<p>Crema capilar</p>
+<p class="precio">$1650</p>
+<button onclick="agregarCarrito('Creema capilar', 1650)" class="btn-comprar">Agregar al Carrito</button>
+</div>
+
+<div class="producto">
+<img src="image copy/descargar (28).jpg" alt="Good hair day every day">
+<p>good hair day every day</p>
+<p class="precio">$1750</p>
+<button onclick="agregarCarrito('Good hair day every day', 1650)" class="btn-comprar">Agregar al Carrito</button>
+</div>
+
+<div class="producto">
+<img src="image copy/descargar (16).jpg" alt="">
+<p>wella</p>
+<p class="precio">$1600</p>
+<button onclick="agregarCarrito('Good hair day every day', 1650)" class="btn-comprar">Agregar al Carrito</button>
+</div>
+
+<div class="producto">
+<img src="image copy/descargar (48).jpg" alt="">
+<p>Innisfree</p>
+<p class="precio">$4000</p>
+<button onclick="agregarCarrito('Good hair day every day', 1650)" class="btn-comprar">Agregar al Carrito</button>
+</div>
+
+<div class="producto">
+<img src="image copy/⠀ _for I'm From__Directing & Photography_ Gitae Um_Styling_ Team CARROT__Contact_ DM or studio_carrot@naver_com.jpg" alt="">
+<p>l,m from</p>
+<p class="precio">$1200</p>
+<button onclick="agregarCarrito('Good hair day every day', 1650)" class="btn-comprar">Agregar al Carrito</button>
+</div>
+
+<div class="producto">
+<img src="image copy/Embrace the air-dry_ start loving your natural hair.jpg" alt="">
+<p>Hairl</p>
+<p class="precio">$900</p>
+<button onclick="agregarCarrito('Good hair day every day', 1650)" class="btn-comprar">Agregar al Carrito</button>
+</div>
+
+<div class="producto">
+<img src="image copy/Dippity-do Dream Team.jpg" alt="">
+<p>curtel</p>
+<p class="precio">$7000</p>
+<button onclick="agregarCarrito('Good hair day every day', 1650)" class="btn-comprar">Agregar al Carrito</button>
+</div>
+
+<div class="producto">
+<img src="image copy/Нейрофото гель для душа, косметика, предметное фото (1).jpg" alt="">
+<p>Espuma hidratadora</p>
+<p class="precio">$1000</p>
+<button onclick="agregarCarrito('Good hair day every day', 1650)" class="btn-comprar">Agregar al Carrito</button>
+</div>
+
+<div class="producto">
+<img src="image copy/Instagram.jpg" alt="">
+<p>Melobody</p>
+<p class="precio">$8000</p>
+<button onclick="agregarCarrito('Good hair day every day', 1650)" class="btn-comprar">Agregar al Carrito</button>
+</div>
+
+<div class="producto">
+<img src="image copy/descargar (51).jpg" alt="">
+<p>Body</p>
+<p>curtel</p>
+<p class="precio">$6700</p>
+<button onclick="agregarCarrito('Good hair day every day', 1650)" class="btn-comprar">Agregar al Carrito</button>
+</div>
+
+</div>
+</section>
+
+<hr>
+
+<section class="media">
+
+<h2>Promociones</h2>
+
+<p>
+Descubre nuestras promociones especiales en tratamientos capilares,
+productos anti frizz, mascarillas nutritivas y kits de reparación.
+</p>
+
+<p>
+🚚 Envíos a todo el país<br>
+💳 Pagos seguros<br>
+✅ Garantía en nuestros productos
+</p>
+
+</section>
+
+<hr>
+
+<footer>
+  <div class="footer-content">
+    <p>© 2026 Vanidad Terciopelo. Productos profesionales para el cuidado de tu cabello.</p>
+    <div class="social-buttons">
+      <button type="button" onclick="openSocial('facebook')">Facebook</button>
+      <button type="button" onclick="openSocial('instagram')">Instagram</button>
+      <button type="button" onclick="openSocial('whatsapp')">WhatsApp</button>
+      <button type="button" onclick="openSocial('tiktok')">TikTok</button>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

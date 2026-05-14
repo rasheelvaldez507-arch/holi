@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<title>Acerca de - Vanidad Terciopelo</title>
+<link rel="stylesheet" href="style.css">
+<link rel="icon" href="logo.svg">
+</head>
+
+<body class="acerca">
+
+<!-- AUDIO DE FONDO -->
+<audio id="musica-fondo" loop>
+  <source src="audios/videoplayback.m4a" type="audio/mp4">
+</audio>
+
+<!-- CONTROL DE MÚSICA -->
+<div class="control-musica">
+  <button onclick="toggleMusica()" id="btn-musica"></button>
+</div>
+
+<!-- MENÚ -->
+<nav class="menu">
+  <h2 class="logo">
+    <img src="logo.svg" alt="Logo Vanidad Terciopelo" class="logo-img">
+    Vanidad Terciopelo
+  </h2>
+
+  <div class="links">
+    <a href="index.html">Inicio</a>
+    <a href="productos.html">Productos</a>
+    <a href="contactos.html">Contacto</a>
+    <a href="acerca de.html" class="activo">Acerca de</a>
+    <a href="ubicacion.html">Ubicación</a>
+  </div>
+
+  <div class="carrito-icono" onclick="toggleCarrito()">
+    🛒 <span id="contador">0</span>
+  </div>
+</nav>
+
+<!-- CARRITO -->
+<div id="panel-carrito" class="panel-carrito">
+  <h3>Carrito</h3>
+  <ul id="lista-carrito"></ul>
+  <p>Total: $<span id="total">0</span></p>
+  <button onclick="vaciarCarrito()">Vaciar Carrito</button>
+  <button onclick="toggleCarrito()" class="btn-cerrar">Cerrar</button>
+</div>
+
+<!-- CONTENIDO -->
+<section class="media">
+
+<h1>Sobre Nosotros</h1>
+
+<p>
+Vanidad Terciopelo es una tienda dedicada al cuidado del cabello.
+Nuestro objetivo es ofrecer productos de alta calidad para hidratar,
+reparar y fortalecer tu pelo.
+</p>
+
+<br>
+
+<p>Trabajamos con productos especializados para:</p>
+
+<ol class="acerca-list">
+  <li>Controlar el frizz</li>
+  <li>Hidratar el cabello</li>
+  <li>Reparar el daño químico</li>
+  <li>Mantener el brillo natural</li>
+</ol>
+
+<p>
+Nos esforzamos por ofrecer la mejor experiencia de compra con envíos
+seguros y productos garantizados.
+</p>
+
+<br>
+
+<h2>Nuestra Historia</h2>
+
+<p>
+Vanidad Terciopelo nació en 2024 con la visión de revolucionar el cuidado del cabello en República Dominicana. Fundada por un equipo de expertos en cosmetología y belleza, nuestra tienda comenzó como un pequeño local en Santiago y rápidamente se expandió gracias a la demanda de productos naturales y efectivos.
+</p>
+
+<p>
+Desde entonces, hemos crecido para convertirnos en una referencia en el mercado, ofreciendo una amplia gama de tratamientos capilares profesionales que combinan ingredientes naturales con la última tecnología en cuidado del cabello.
+</p>
+
+<br>
+
+<h2>Nuestra Misión</h2>
+
+<p>
+Nuestra misión es empoderar a las personas para que se sientan seguras y hermosas con su cabello natural. Creemos que el cabello saludable es la base de la confianza personal, y por eso nos dedicamos a proporcionar productos que no solo transforman el aspecto, sino que también nutren y protegen el cabello desde adentro.
+</p>
+
+<p>
+Trabajamos directamente con proveedores locales y internacionales para asegurar la calidad y frescura de nuestros productos, garantizando que cada cliente reciba lo mejor en cuidado capilar.
+</p>
+
+<br>
+
+<h2>Por Qué Elegirnos</h2>
+
+<ul>
+  <li><strong>Productos de Calidad:</strong> Seleccionamos cuidadosamente cada producto para asegurar su efectividad y seguridad.</li>
+  <li><strong>Asesoramiento Personalizado:</strong> Nuestro equipo de expertos está disponible para recomendar tratamientos según tu tipo de cabello.</li>
+  <li><strong>Envíos Rápidos:</strong> Entregamos a toda la República Dominicana con tiempos de entrega competitivos.</li>
+  <li><strong>Garantía de Satisfacción:</strong> Si no estás satisfecho con tu compra, te devolvemos tu dinero.</li>
+</ul>
+
+<br>
+
+<!-- BOTONES -->
+<div class="botones-acerca">
+  <a href="productos.html" class="boton">Ver Productos</a>
+  <a href="contactos.html" class="boton boton-secundario">Contáctanos</a>
+</div>
+
+</section>
+
+<!-- FOOTER -->
+<footer>
+  <div class="footer-content">
+    <p>© 2026 Vanidad Terciopelo. Productos profesionales para el cuidado de tu cabello.</p>
+    <div class="social-buttons">
+      <button type="button" onclick="openSocial('facebook')">Facebook</button>
+      <button type="button" onclick="openSocial('instagram')">Instagram</button>
+      <button type="button" onclick="openSocial('whatsapp')">WhatsApp</button>
+      <button type="button" onclick="openSocial('tiktok')">TikTok</button>
+    </div>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>
